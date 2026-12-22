@@ -1,0 +1,271 @@
+<!doctype html>
+<html dir="rtl" lang="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تجهيز CV — نسخة مصممة ونسخة ATS جاهزة للتقديم</title>
+<meta name="description" content="خدمة تجهيز سيرة ذاتية (CV) عربي أو إنجليزي: نسختين — واحدة مصممة وواحدة ATS تعدي الفرز الإلكتروني — بملف Word وPDF، تسليم في يومين، تعديل واحد مجاني.">
+<style>
+  :root{
+    --ink:#12211f; --muted:#5d6f6c; --line:#dfe7e5;
+    --teal:#0f3d3e; --teal-soft:#eef5f4; --gold:#b8892f;
+    --bg:#fbfcfc;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:"Noto Kufi Arabic","Noto Sans Arabic",system-ui,-apple-system,"Segoe UI",sans-serif;
+    color:var(--ink);background:var(--bg);line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{width:min(1040px,calc(100% - 40px));margin-inline:auto}
+  /* hero */
+  .hero{background:linear-gradient(160deg,#0f3d3e 0%,#123f3c 55%,#1a4f45 100%);color:#f2f8f7;padding:64px 0 56px;position:relative;overflow:hidden}
+  .hero::after{content:"";position:absolute;inset-inline-start:-80px;bottom:-120px;width:320px;height:320px;border-radius:50%;background:rgba(184,137,47,.18)}
+  .eyebrow{display:inline-block;font-size:.8rem;letter-spacing:.14em;color:#a9d3cb;border:1px solid rgba(169,211,203,.45);border-radius:999px;padding:5px 14px;margin-bottom:22px}
+  h1{font-size:clamp(1.75rem,4.4vw,2.9rem);line-height:1.35;font-weight:700;letter-spacing:-.2px;max-width:19ch}
+  .lead{margin-top:18px;font-size:clamp(1rem,2vw,1.12rem);color:#cfe4e0;max-width:52ch}
+  .pricerow{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-top:30px}
+  .price{font-size:2rem;font-weight:700;color:#fff}
+  .price small{font-size:.95rem;font-weight:400;color:#a9d3cb;margin-inline-start:8px}
+  .btn{display:inline-block;background:var(--gold);color:#1c1305;font-weight:700;text-decoration:none;
+       padding:14px 30px;border-radius:10px;border:0;font-size:1rem;font-family:inherit;cursor:pointer}
+  .btn:hover{background:#c99a3c}
+  .btn.ghost{background:transparent;color:#e9f4f2;border:1px solid rgba(233,244,242,.45)}
+  .btn.ghost:hover{background:rgba(255,255,255,.08)}
+  /* sections */
+  section{padding:56px 0}
+  section + section{border-top:1px solid var(--line)}
+  h2{font-size:clamp(1.25rem,2.6vw,1.6rem);font-weight:700;margin-bottom:8px}
+  .sub{color:var(--muted);margin-bottom:28px;max-width:60ch}
+  .cards{display:grid;gap:16px;grid-template-columns:1fr}
+  @media(min-width:720px){.cards{grid-template-columns:1fr 1fr}}
+  .card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px}
+  .card h3{font-size:1.02rem;margin-bottom:6px}
+  .card p{color:var(--muted);font-size:.95rem}
+  .num{display:inline-flex;width:30px;height:30px;align-items:center;justify-content:center;border-radius:50%;
+       background:var(--teal-soft);color:var(--teal);font-weight:700;font-size:.9rem;margin-bottom:12px}
+  /* steps */
+  .steps{display:grid;gap:18px;grid-template-columns:1fr}
+  @media(min-width:720px){.steps{grid-template-columns:repeat(3,1fr)}}
+  .step{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px}
+  .step b{display:block;margin-bottom:4px}
+  .step span{color:var(--muted);font-size:.95rem}
+  /* samples */
+  .shot{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#eef2f1}
+  .shot img{display:block;width:100%;height:auto}
+  .note{font-size:.88rem;color:var(--muted);margin-top:14px}
+  .explain{background:#fff;border:1px solid var(--line);border-inline-start:5px solid var(--gold);border-radius:14px;padding:26px}
+  .explain h2{margin-bottom:12px}
+  .explain p{color:#33413f;font-size:1rem;line-height:1.85}
+  .explain p + p{margin-top:12px}
+  /* order */
+  .orderbox{display:grid;gap:28px;grid-template-columns:1fr}
+  @media(min-width:860px){.orderbox{grid-template-columns:1.15fr .85fr}}
+  form{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px}
+  label{display:block;font-size:.92rem;font-weight:700;margin-bottom:6px}
+  .field{margin-bottom:16px}
+  input,textarea,select{width:100%;font-family:inherit;font-size:1rem;color:var(--ink);
+    background:#fbfcfc;border:1px solid #cfdad8;border-radius:10px;padding:12px 14px;line-height:1.6}
+  input:focus,textarea:focus,select:focus{outline:2px solid rgba(15,61,62,.35);border-color:var(--teal)}
+  textarea{min-height:110px;resize:vertical}
+  .actions{display:flex;flex-direction:column;gap:10px;margin-top:6px}
+  @media(min-width:520px){.actions{flex-direction:row}}
+  .actions .btn{flex:1;text-align:center}
+  .btn.outline{background:#fff;color:var(--teal);border:1px solid #bfd2cf}
+  .btn.outline:hover{background:var(--teal-soft)}
+  .hint{font-size:.85rem;color:var(--muted);margin-top:12px}
+  .warn{color:#a12b1d;font-size:.9rem;margin-top:10px;display:none}
+  /* side panel */
+  .panel{background:var(--teal);color:#e9f4f2;border-radius:16px;padding:26px;align-self:start}
+  .panel h3{font-size:1.05rem;margin-bottom:14px;color:#fff}
+  .panel ul{list-style:none;display:grid;gap:10px;font-size:.95rem;color:#cfe4e0}
+  .panel li::before{content:"✓";color:#8fd0c2;margin-inline-end:8px}
+  .payline{margin-top:20px;padding-top:18px;border-top:1px solid rgba(255,255,255,.18);font-size:.92rem;color:#cfe4e0}
+  footer{padding:34px 0 46px;color:var(--muted);font-size:.88rem;border-top:1px solid var(--line)}
+  footer b{color:var(--ink)}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="eyebrow">خدمة تجهيز سيرة ذاتية</span>
+    <h1>سيرتك بنسختين: واحدة بشكل حلو، وواحدة تعدّي الفرز الإلكتروني</h1>
+    <p class="lead">تبعت بياناتك وخبرتك، ونجهزلك نسختين من نفس السيرة الذاتية: نسخة مصممة بشكل مرتب تبعتها للبشر، ونسخة ATS نقية تعدّي الفرز الإلكتروني في مواقع الوظائف. عربي أو إنجليزي، بملف Word تقدر تعدل عليه وPDF جاهز للإرسال.</p>
+    <div class="pricerow">
+      <div class="price">٦ دولار<small>النسختين مع بعض · عربي أو إنجليزي · تعديل واحد مجاني</small></div>
+    </div>
+    <div class="pricerow">
+      <a class="btn" href="#order">اطلب سيرتك الآن</a>
+      <a class="btn ghost" href="#samples">شوف نماذج</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="wrap">
+    <h2>اللي بتاخده</h2>
+    <p class="sub">الخدمة مش قالب بتعدل عليه بنفسك. إحنا بنكتب ونرتب الـCV بمعلوماتك إنت، ونسلمها جاهزة.</p>
+    <div class="cards">
+      <div class="card">
+        <div class="num">١</div>
+        <h3>نسختين من نفس السيرة</h3>
+        <p>نسخة <b>مصممة</b> بشكل مرتب وواضح تبعتها للبشر، ونسخة <b>ATS</b> نقية: عمود واحد، من غير جداول ولا صور ولا أيقونات، وعناوين أقسام قياسية — دي اللي بيقراها الفرز الإلكتروني في مواقع الوظائف.</p>
+      </div>
+      <div class="card">
+        <div class="num">٢</div>
+        <h3>نسخة ATS مبنية على إعلان الوظيفة</h3>
+        <p>بتاخد الكلمات المفتاحية من إعلان الوظيفة اللي بتقدم عليها (اسم الوظيفة، البرامج، المهارات) وتتكتب في النسخة الـATS، عشان تظهر في نتائج البحث عند الشركة.</p>
+      </div>
+      <div class="card">
+        <div class="num">٣</div>
+        <h3>Word + PDF لكل نسخة</h3>
+        <p>تفتح ملف الـWord وتغيّر فيه بنفسك بعد التسليم، والـPDF جاهز تبعته على واتساب أو إيميل أو ترفعه على الموقع.</p>
+      </div>
+      <div class="card">
+        <div class="num">٤</div>
+        <h3>تعديل واحد مجاني</h3>
+        <p>بعد التسليم، لو عايز تغيّر حاجة أو تضيف خبرة، التعديل الأول علينا.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <div class="explain">
+      <h2>يعني إيه ATS؟ وليه يهمك؟</h2>
+      <p>معظم الشركات بتحط السير الذاتية على برنامج بيفرزها قبل ما أي حد يشوفها. البرنامج ده بيقرا النص بس — مش بيفهم الألوان ولا الجداول ولا الصور. فلو التصميم معقد، ممكن يقرا سيرتك غلط أو ميعرفش يقراها خالص، وتتشال من غير ما حد يبص عليها.</p>
+      <p>عشان كده بنسلمك نسختين: واحدة شكلها حلو ومرتب للعين تبعتها لأي حد، وواحدة مصممة مخصوص عشان البرنامج يقراها صح — عمود واحد، من غير جداول ولا صور، وعناوين أقسام معروفة — وبنكتب فيها الكلمات اللي في إعلان الوظيفة اللي بتقدم عليها.</p>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <h2>إزاي بنشتغل</h2>
+    <p class="sub">تلات خطوات، من غير حساب ولا تسجيل.</p>
+    <div class="steps">
+      <div class="step"><b>١. تبعت بياناتك</b><span>من الفورم تحت: اسمك، الوظيفة اللي بتقدم عليها ولينك إعلانها، خبرتك وتعليمك، وطريقة تواصل.</span></div>
+      <div class="step"><b>٢. نجهزها ونسألك</b><span>لو فيه حاجة ناقصة أو مش واضحة، بنسألك عليها قبل ما نبدأ الكتابة.</span></div>
+      <div class="step"><b>٣. تستلم النسختين</b><span>مصممة + ATS، كل واحدة Word وPDF، على واتساب أو إيميل في ميعاد متفق عليه (غالبًا يومين).</span></div>
+    </div>
+  </section>
+
+  <section class="wrap" id="samples">
+    <h2>نماذج من الشغل</h2>
+    <p class="sub">تلاتة من الأشكال اللي بنسلمها، وكل واحدة بنسختين: مصممة + ATS.</p>
+    <div class="shot"><img src="samples.png" alt="ثلاثة نماذج سيرة ذاتية مصممة: عربي بتصميم جانبي، إنجليزي، وعربي لمهندس زراعي"></div>
+    <p class="note"><b>النسخة المصممة</b> — دي اللي بتبعتها للبشر: مسؤول التوظيف أو الإيميل.</p>
+
+    <div class="shot" style="margin-top:22px"><img src="samples-ats.png" alt="نفس النماذج التلاتة بنسخة ATS: عمود واحد، عناوين أقسام قياسية، من غير ألوان ولا جداول"></div>
+    <p class="note"><b>نسخة ATS</b> — نفس المحتوى بالظبط، عمود واحد وعناوين قياسية، عشان تعدّي الفرز الإلكتروني.</p>
+
+    <p class="note">النماذج المعروضة ببيانات وهمية للتوضيح بس. الـCV بتاعك بيتكتب ببياناتك الحقيقية.</p>
+  </section>
+
+  <section class="wrap" id="order">
+    <h2>ابعت بياناتك</h2>
+    <p class="sub">املأ الخانات واضغط الزر، الرسالة هتتجهز لوحدها وتبعتلها على واتساب أو إيميل.</p>
+    <div class="orderbox">
+      <form id="orderForm" novalidate>
+        <div class="field">
+          <label for="name">الاسم</label>
+          <input id="name" name="name" type="text" placeholder="اسمك زي ما تحب يظهر في الـCV">
+        </div>
+        <div class="field">
+          <label for="job">الوظيفة اللي بتقدم عليها</label>
+          <input id="job" name="job" type="text" placeholder="مثال: محاسب عام، مهندس جودة زراعية، مسؤول مبيعات">
+        </div>
+        <div class="field">
+          <label for="ad">لينك إعلان الوظيفة (لو موجود)</label>
+          <input id="ad" name="ad" type="text" placeholder="انسخ لينك الوظيفة من LinkedIn أو Wuzzuf أو أي موقع — بناخد منه الكلمات المفتاحية">
+        </div>
+        <div class="field">
+          <label for="lang">لغة الـCV</label>
+          <select id="lang" name="lang">
+            <option value="عربي">عربي</option>
+            <option value="إنجليزي">إنجليزي</option>
+            <option value="عربي وإنجليزي (النسختين)">عربي وإنجليزي (النسختين)</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="exp">الخبرة والتعليم</label>
+          <textarea id="exp" name="exp" placeholder="اكتب باختصار: الشهادة وسنة التخرج، وأي شغل أو تدريب عملته (المكان والمدة واللي كنت بتعمله). لو خريج جديد اكتب كده."></textarea>
+        </div>
+        <div class="field">
+          <label for="contact">إيميل أو رقم واتساب للتواصل</label>
+          <input id="contact" name="contact" type="text" placeholder="مثال: name@email.com أو 01xxxxxxxxx">
+        </div>
+        <div class="actions">
+          <button class="btn" type="button" id="waBtn">ابعت على واتساب</button>
+          <button class="btn outline" type="button" id="mailBtn">ابعت على إيميل</button>
+        </div>
+        <div class="warn" id="warn">اكتب الاسم وطريقة التواصل الأول، عشان نقدر نرد عليك.</div>
+        <p class="hint">مش لازم تكتب كل حاجة دلوقتي — ناقص أي معلومة بنسألك عليها.</p>
+      </form>
+
+      <aside class="panel">
+        <h3>قبل ما تطلب</h3>
+        <ul>
+          <li>نسختين: مصممة + ATS</li>
+          <li>صفحة واحدة، عربي أو إنجليزي</li>
+          <li>تسليم في يومين (المستعجل بنتفق عليه)</li>
+          <li>الكلمات المفتاحية من إعلان الوظيفة</li>
+          <li>تعديل واحد مجاني بعد التسليم</li>
+          <li>بياناتك مش بتتنشر ولا بتتشارك</li>
+        </ul>
+        <div class="payline">
+          <b>الدفع:</b> إنستاباي أو فودافون كاش.<br>
+          كلمنا ونديك رقم الحساب، وبعد التحويل بنبدأ الشغل.
+        </div>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <b>تجهيز CV</b> — نسخة مصممة ونسخة ATS، عربي أو إنجليزي، تسليم في يومين، تعديل واحد مجاني.
+  </div>
+</footer>
+
+<script>
+(function(){
+  var PHONE = "201012019421";
+  var EMAIL = "khaternaser5@gmail.com";
+
+  function value(id){ return (document.getElementById(id).value || "").trim(); }
+
+  function buildMessage(){
+    return [
+      "طلب تجهيز سيرة ذاتية",
+      "",
+      "الاسم: " + value("name"),
+      "الوظيفة اللي بقدم عليها: " + value("job"),
+      "لينك إعلان الوظيفة: " + value("ad"),
+      "لغة الـCV: " + value("lang"),
+      "الخبرة والتعليم: " + value("exp"),
+      "للتواصل: " + value("contact")
+    ].join("\n");
+  }
+
+  function check(){
+    var ok = value("name") !== "" && value("contact") !== "";
+    document.getElementById("warn").style.display = ok ? "none" : "block";
+    return ok;
+  }
+
+  document.getElementById("waBtn").addEventListener("click", function(){
+    if(!check()) return;
+    window.open("https://wa.me/" + PHONE + "?text=" + encodeURIComponent(buildMessage()), "_blank");
+  });
+
+  document.getElementById("mailBtn").addEventListener("click", function(){
+    if(!check()) return;
+    var href = "mailto:" + EMAIL
+      + "?subject=" + encodeURIComponent("طلب تجهيز سيرة ذاتية — " + value("name"))
+      + "&body=" + encodeURIComponent(buildMessage());
+    window.location.href = href;
+  });
+})();
+</script>
+</body>
+</html>
